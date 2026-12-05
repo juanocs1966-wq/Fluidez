@@ -1,0 +1,29 @@
+{
+	"schemaVersion": 1,
+	"id": "fluidez",
+	"version": "${version}",
+	"name": "Fluidez",
+	"description": "Más FPS sin cambiar la experiencia vanilla: recorta entidades decorativas lejanas, limita ráfagas de partículas y baja los FPS cuando la ventana no está enfocada. Compatible con Sodium.",
+	"authors": ["Fluidez"],
+	"license": "MIT",
+	"icon": "assets/fluidez/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["dev.fluidez.FluidezClient"]
+	},
+	"mixins": [
+		{
+			"config": "fluidez.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.5",
+		"minecraft": "~26.3",
+		"java": ">=25",
+		"fabric-api": "*"
+	},
+	"suggests": {
+		"sodium": "*"
+	}
+}
